@@ -6,7 +6,7 @@ A frontend-only **Student Registration & Report Management System** for an acade
 
 Built as the Growbytee Global developer interview assignment (React, TypeScript, mock data, no backend).
 
-- **Live demo:** `<add your deployed link>`
+- **Live demo:** `https://growbytee-student-management-jqxnng62p.vercel.app/`
 - **Repository:** `https://github.com/SubramanianAnand/growbytee-student-management.git`
 
 ## Demo login
