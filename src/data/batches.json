@@ -1,0 +1,50 @@
+[
+  {
+    "id": "FS-APR-01",
+    "course": "Full Stack Development",
+    "name": "Full Stack April Batch 1",
+    "startDate": "2026-04-06",
+    "endDate": "2027-04-05",
+    "timing": "10:00 - 12:00",
+    "days": ["Mon", "Wed", "Fri"],
+    "trainerId": "EMP-001",
+    "capacity": 25,
+    "status": "Running"
+  },
+  {
+    "id": "DA-JUN-01",
+    "course": "Data Analytics",
+    "name": "Data Analytics June Batch 1",
+    "startDate": "2026-06-15",
+    "endDate": "2027-01-15",
+    "timing": "14:00 - 16:00",
+    "days": ["Tue", "Thu", "Sat"],
+    "trainerId": "EMP-003",
+    "capacity": 20,
+    "status": "Running"
+  },
+  {
+    "id": "UX-AUG-01",
+    "course": "UI/UX Design",
+    "name": "UI/UX August Batch 1",
+    "startDate": "2026-08-03",
+    "endDate": "2027-02-03",
+    "timing": "11:00 - 13:00",
+    "days": ["Mon", "Wed"],
+    "trainerId": "EMP-004",
+    "capacity": 20,
+    "status": "Running"
+  },
+  {
+    "id": "DM-OCT-01",
+    "course": "Digital Marketing",
+    "name": "Digital Marketing October Batch 1",
+    "startDate": "2026-10-05",
+    "endDate": "2027-01-05",
+    "timing": "16:00 - 18:00",
+    "days": ["Tue", "Thu"],
+    "trainerId": "EMP-005",
+    "capacity": 15,
+    "status": "Running"
+  }
+]

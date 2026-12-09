@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CR-0001",
+    "date": "2026-12-02",
+    "batchId": "FS-APR-01",
+    "trainerId": "EMP-001",
+    "topic": "State management with React hooks",
+    "module": "Module 7: React Fundamentals",
+    "description": "Covered useState and useReducer, lifting state up and when a reducer is the better choice. Live-coded a shopping cart to compare both approaches.",
+    "tasksGiven": "Build a todo app with useReducer and persist it to localStorage.",
+    "taskStatus": "In Progress",
+    "performance": [
+      { "studentId": "STU-2026-00116", "rating": 4 },
+      { "studentId": "STU-2026-00117", "rating": 4 },
+      { "studentId": "STU-2026-00125", "rating": 5 }
+    ],
+    "remarks": "Gokul was absent. Share the recording and notes with him.",
+    "nextClassPlan": "Context API and custom hooks."
+  },
+  {
+    "id": "CR-0002",
+    "date": "2026-12-02",
+    "batchId": "UX-AUG-01",
+    "trainerId": "EMP-004",
+    "topic": "Design systems and component libraries",
+    "module": "Module 5: UI Systems",
+    "description": "Introduced design tokens, variants and component documentation. Reviewed how a button and form field scale across a product.",
+    "tasksGiven": "Create a button and form-field component set in Figma with variants.",
+    "taskStatus": "Not Started",
+    "performance": [{ "studentId": "STU-2026-00120", "rating": 5 }],
+    "remarks": "",
+    "nextClassPlan": "Accessibility and colour contrast review."
+  },
+  {
+    "id": "CR-0003",
+    "date": "2026-12-01",
+    "batchId": "DA-JUN-01",
+    "trainerId": "EMP-003",
+    "topic": "SQL window functions",
+    "module": "Module 6: Advanced SQL",
+    "description": "Explained PARTITION BY and ORDER BY inside OVER, then ROW_NUMBER, RANK and running totals with a sales dataset.",
+    "tasksGiven": "Solve 10 ranking problems using ROW_NUMBER and RANK.",
+    "taskStatus": "Submitted",
+    "performance": [{ "studentId": "STU-2026-00118", "rating": 4 }],
+    "remarks": "Vikram was absent (currently on hold).",
+    "nextClassPlan": "Query optimisation and indexes."
+  },
+  {
+    "id": "CR-0004",
+    "date": "2026-12-01",
+    "batchId": "DM-OCT-01",
+    "trainerId": "EMP-005",
+    "topic": "Meta Ads campaign structure",
+    "module": "Module 3: Paid Social",
+    "description": "Walked through campaigns, ad sets and ads, audience targeting options and how budget is split between ad sets.",
+    "tasksGiven": "Draft a campaign plan with audience, budget and creatives for a local business.",
+    "taskStatus": "In Progress",
+    "performance": [{ "studentId": "STU-2026-00122", "rating": 4 }],
+    "remarks": "",
+    "nextClassPlan": "Reading ad analytics and optimising spend."
+  }
+]

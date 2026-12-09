@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ALC-0001",
+    "employeeId": "EMP-007",
+    "targetType": "Batch",
+    "targetId": "UX-AUG-01",
+    "role": "Design reviews",
+    "startDate": "2026-08-10",
+    "endDate": "",
+    "status": "Active",
+    "remarks": "Weekly portfolio feedback"
+  },
+  {
+    "id": "ALC-0002",
+    "employeeId": "EMP-009",
+    "targetType": "Batch",
+    "targetId": "FS-APR-01",
+    "role": "Code mentoring",
+    "startDate": "2026-06-01",
+    "endDate": "",
+    "status": "Active",
+    "remarks": "Friday lab sessions"
+  },
+  {
+    "id": "ALC-0003",
+    "employeeId": "EMP-008",
+    "targetType": "Batch",
+    "targetId": "DM-OCT-01",
+    "role": "Live campaign guidance",
+    "startDate": "2026-10-12",
+    "endDate": "",
+    "status": "Active",
+    "remarks": ""
+  },
+  {
+    "id": "ALC-0004",
+    "employeeId": "EMP-010",
+    "targetType": "Batch",
+    "targetId": "FS-APR-01",
+    "role": "Class recordings",
+    "startDate": "2026-04-06",
+    "endDate": "2026-09-30",
+    "status": "Ended",
+    "remarks": "Moved to another project"
+  },
+  {
+    "id": "ALC-0005",
+    "employeeId": "EMP-009",
+    "targetType": "Student",
+    "targetId": "STU-2026-00123",
+    "role": "New joiner mentoring",
+    "startDate": "2026-11-24",
+    "endDate": "",
+    "status": "Active",
+    "remarks": "Catch-up on missed modules"
+  },
+  {
+    "id": "ALC-0006",
+    "employeeId": "EMP-002",
+    "targetType": "Student",
+    "targetId": "STU-2026-00119",
+    "role": "Re-engagement follow-up",
+    "startDate": "2026-11-10",
+    "endDate": "",
+    "status": "Active",
+    "remarks": "Student is on hold"
+  }
+]

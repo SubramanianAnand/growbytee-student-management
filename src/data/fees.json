@@ -1,0 +1,182 @@
+[
+  {
+    "id": "FEE-0001",
+    "studentId": "STU-2026-00116",
+    "courseFee": 60000,
+    "discount": 5000,
+    "nextPaymentDate": "",
+    "payments": [
+      {
+        "date": "2026-04-06",
+        "amount": 20000,
+        "mode": "UPI",
+        "remarks": "Admission payment"
+      },
+      {
+        "date": "2026-07-05",
+        "amount": 20000,
+        "mode": "Bank Transfer",
+        "remarks": "Second instalment"
+      },
+      {
+        "date": "2026-10-05",
+        "amount": 15000,
+        "mode": "UPI",
+        "remarks": "Final instalment"
+      }
+    ]
+  },
+  {
+    "id": "FEE-0002",
+    "studentId": "STU-2026-00117",
+    "courseFee": 60000,
+    "discount": 0,
+    "nextPaymentDate": "2026-12-10",
+    "payments": [
+      {
+        "date": "2026-04-08",
+        "amount": 25000,
+        "mode": "Cash",
+        "remarks": "Admission payment"
+      },
+      {
+        "date": "2026-08-10",
+        "amount": 20000,
+        "mode": "UPI",
+        "remarks": "Second instalment"
+      }
+    ]
+  },
+  {
+    "id": "FEE-0003",
+    "studentId": "STU-2026-00118",
+    "courseFee": 48000,
+    "discount": 3000,
+    "nextPaymentDate": "2026-12-05",
+    "payments": [
+      {
+        "date": "2026-06-15",
+        "amount": 15000,
+        "mode": "UPI",
+        "remarks": "Admission payment"
+      },
+      {
+        "date": "2026-09-15",
+        "amount": 15000,
+        "mode": "Card",
+        "remarks": "Second instalment"
+      }
+    ]
+  },
+  {
+    "id": "FEE-0004",
+    "studentId": "STU-2026-00119",
+    "courseFee": 48000,
+    "discount": 0,
+    "nextPaymentDate": "2026-11-20",
+    "payments": [
+      {
+        "date": "2026-06-17",
+        "amount": 12000,
+        "mode": "Cash",
+        "remarks": "Admission payment"
+      }
+    ]
+  },
+  {
+    "id": "FEE-0005",
+    "studentId": "STU-2026-00120",
+    "courseFee": 40000,
+    "discount": 2000,
+    "nextPaymentDate": "2026-12-15",
+    "payments": [
+      {
+        "date": "2026-08-03",
+        "amount": 20000,
+        "mode": "UPI",
+        "remarks": "Admission payment"
+      }
+    ]
+  },
+  {
+    "id": "FEE-0006",
+    "studentId": "STU-2026-00121",
+    "courseFee": 40000,
+    "discount": 0,
+    "nextPaymentDate": "",
+    "payments": [
+      {
+        "date": "2026-08-05",
+        "amount": 40000,
+        "mode": "Bank Transfer",
+        "remarks": "Paid in full"
+      }
+    ]
+  },
+  {
+    "id": "FEE-0007",
+    "studentId": "STU-2026-00122",
+    "courseFee": 30000,
+    "discount": 1500,
+    "nextPaymentDate": "2026-12-20",
+    "payments": [
+      {
+        "date": "2026-10-05",
+        "amount": 15000,
+        "mode": "UPI",
+        "remarks": "Admission payment"
+      }
+    ]
+  },
+  {
+    "id": "FEE-0008",
+    "studentId": "STU-2026-00123",
+    "courseFee": 60000,
+    "discount": 5000,
+    "nextPaymentDate": "2026-12-08",
+    "payments": [
+      {
+        "date": "2026-11-23",
+        "amount": 10000,
+        "mode": "UPI",
+        "remarks": "Admission payment"
+      }
+    ]
+  },
+  {
+    "id": "FEE-0009",
+    "studentId": "STU-2026-00124",
+    "courseFee": 30000,
+    "discount": 0,
+    "nextPaymentDate": "2026-12-16",
+    "payments": [
+      {
+        "date": "2026-11-16",
+        "amount": 10000,
+        "mode": "Cash",
+        "remarks": "Admission payment"
+      }
+    ]
+  },
+  {
+    "id": "FEE-0010",
+    "studentId": "STU-2026-00125",
+    "courseFee": 60000,
+    "discount": 5000,
+    "nextPaymentDate": "2026-12-12",
+    "payments": [
+      {
+        "date": "2026-04-06",
+        "amount": 15000,
+        "mode": "UPI",
+        "remarks": "Admission payment"
+      },
+      {
+        "date": "2026-08-06",
+        "amount": 15000,
+        "mode": "UPI",
+        "remarks": "Second instalment"
+      }
+    ]
+  }
+]

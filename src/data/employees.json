@@ -1,0 +1,82 @@
+[
+  {
+    "id": "EMP-001",
+    "name": "Rohit Nair",
+    "type": "Trainer",
+    "email": "rohit.nair@growbytee.example",
+    "mobile": "9000011001",
+    "status": "Active"
+  },
+  {
+    "id": "EMP-002",
+    "name": "Divya Menon",
+    "type": "Counsellor",
+    "email": "divya.menon@growbytee.example",
+    "mobile": "9000011002",
+    "status": "Active"
+  },
+  {
+    "id": "EMP-003",
+    "name": "Meera Iyer",
+    "type": "Trainer",
+    "email": "meera.iyer@growbytee.example",
+    "mobile": "9000011003",
+    "status": "Active"
+  },
+  {
+    "id": "EMP-004",
+    "name": "Karan Mehta",
+    "type": "Trainer",
+    "email": "karan.mehta@growbytee.example",
+    "mobile": "9000011004",
+    "status": "Active"
+  },
+  {
+    "id": "EMP-005",
+    "name": "Lavanya Prakash",
+    "type": "Trainer",
+    "email": "lavanya.p@growbytee.example",
+    "mobile": "9000011005",
+    "status": "Active"
+  },
+  {
+    "id": "EMP-006",
+    "name": "Imran Sheikh",
+    "type": "Counsellor",
+    "email": "imran.sheikh@growbytee.example",
+    "mobile": "9000011006",
+    "status": "Active"
+  },
+  {
+    "id": "EMP-007",
+    "name": "Pooja Reddy",
+    "type": "Designer",
+    "email": "pooja.reddy@growbytee.example",
+    "mobile": "9000011007",
+    "status": "Active"
+  },
+  {
+    "id": "EMP-008",
+    "name": "Arjun Das",
+    "type": "Digital Marketing",
+    "email": "arjun.das@growbytee.example",
+    "mobile": "9000011008",
+    "status": "Active"
+  },
+  {
+    "id": "EMP-009",
+    "name": "Sanjay Kumar",
+    "type": "Developer",
+    "email": "sanjay.kumar@growbytee.example",
+    "mobile": "9000011009",
+    "status": "Active"
+  },
+  {
+    "id": "EMP-010",
+    "name": "Nikhil Joseph",
+    "type": "Video Editor",
+    "email": "nikhil.joseph@growbytee.example",
+    "mobile": "9000011010",
+    "status": "Inactive"
+  }
+]

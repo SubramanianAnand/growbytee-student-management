@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ATT-0001",
+    "studentId": "STU-2026-00116",
+    "batchId": "FS-APR-01",
+    "date": "2026-12-02",
+    "status": "Present"
+  },
+  {
+    "id": "ATT-0002",
+    "studentId": "STU-2026-00117",
+    "batchId": "FS-APR-01",
+    "date": "2026-12-02",
+    "status": "Present"
+  },
+  {
+    "id": "ATT-0003",
+    "studentId": "STU-2026-00123",
+    "batchId": "FS-APR-01",
+    "date": "2026-12-02",
+    "status": "Absent"
+  },
+  {
+    "id": "ATT-0004",
+    "studentId": "STU-2026-00125",
+    "batchId": "FS-APR-01",
+    "date": "2026-12-02",
+    "status": "Present"
+  },
+  {
+    "id": "ATT-0005",
+    "studentId": "STU-2026-00120",
+    "batchId": "UX-AUG-01",
+    "date": "2026-12-02",
+    "status": "Present"
+  },
+  {
+    "id": "ATT-0006",
+    "studentId": "STU-2026-00121",
+    "batchId": "UX-AUG-01",
+    "date": "2026-12-02",
+    "status": "Leave"
+  },
+  {
+    "id": "ATT-0007",
+    "studentId": "STU-2026-00118",
+    "batchId": "DA-JUN-01",
+    "date": "2026-12-01",
+    "status": "Present"
+  },
+  {
+    "id": "ATT-0008",
+    "studentId": "STU-2026-00119",
+    "batchId": "DA-JUN-01",
+    "date": "2026-12-01",
+    "status": "Absent"
+  },
+  {
+    "id": "ATT-0009",
+    "studentId": "STU-2026-00122",
+    "batchId": "DM-OCT-01",
+    "date": "2026-12-01",
+    "status": "Present"
+  }
+]
